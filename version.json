@@ -1,9 +1,9 @@
 {
   "product": "LD7",
-  "version": "1.0",
-  "file": "firmware/LD7_V1.0.bin",
-  "size": 2058368,
-  "sha256": "15d528dcc2444a6a3d66c4c7a46f353fbfa0f191fb569f0c6456a15da08783b6",
-  "sig": "MEQCIBlKSfyKMUGIbKXnVGaqHB4KDiqQRWvcEa53fduJI8uMAiBK2XIFHM+9RkatkwqfPS6w4TLuCNYP7PjsjYN2hFI/pg==",
-  "notes": "First release"
+  "version": "1.1",
+  "file": "firmware/LD7_V1.1.bin",
+  "size": 2007424,
+  "sha256": "5fdcaa27bc998364a863566a5f81b78281da1675febdf2ee87af6b3ce055046c",
+  "sig": "MEUCIG9BeMx76YJbDY9JI3kz2u1k37lEgrsgtK3KW7XqbA1RAiEAgaCqn82y/ufmzrm4V76DZEYuSOw57nsOwX3BcPkySiA=",
+  "notes": "LVGL 9, Bluetooth Wi-Fi setup"
 }
